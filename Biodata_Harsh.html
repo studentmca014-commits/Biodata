@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding Biodata</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background: #f7f2eb;
+        padding: 30px;
+        color: #3d2b1f;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: auto;
+        background: #fff;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      /* HEADER */
+
+      .header {
+        text-align: center;
+        padding: 40px 20px 20px;
+        background: linear-gradient(to right, #f8f1e7, #fffaf5);
+      }
+
+      .header h1 {
+        font-size: 55px;
+        color: #5a2d1d;
+        margin-bottom: 10px;
+      }
+
+      .header p {
+        font-size: 20px;
+        color: #777;
+      }
+
+      /* SLIDER */
+
+      .slider {
+        width: 100%;
+        overflow: hidden;
+        margin-top: 20px;
+      }
+
+      .slides {
+        display: flex;
+        width: 300%;
+        animation: slide 12s infinite;
+      }
+
+      .slides img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+      }
+
+      @keyframes slide {
+        0% {
+          margin-left: 0;
+        }
+
+        30% {
+          margin-left: 0;
+        }
+
+        35% {
+          margin-left: -100%;
+        }
+
+        65% {
+          margin-left: -100%;
+        }
+
+        70% {
+          margin-left: -200%;
+        }
+
+        100% {
+          margin-left: -200%;
+        }
+      }
+
+      /* ABOUT SECTION */
+
+      .about {
+        padding: 50px 40px;
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 45px;
+        margin-bottom: 40px;
+        color: #5a2d1d;
+      }
+
+      .about-content {
+        display: flex;
+        gap: 30px;
+        flex-wrap: wrap;
+      }
+
+      .left,
+      .right {
+        flex: 1;
+        min-width: 300px;
+        background: #fffaf5;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      }
+
+      .left h3,
+      .right h3 {
+        font-size: 30px;
+        margin-bottom: 25px;
+        color: #6e3c26;
+        border-bottom: 2px solid #ead7c4;
+        padding-bottom: 10px;
+      }
+
+      .info {
+        font-size: 18px;
+        margin-bottom: 18px;
+        line-height: 1.8;
+      }
+
+      .info span {
+        font-weight: bold;
+        color: #000;
+      }
+
+      /* SOCIAL */
+
+      .social {
+        background: #fdf7f0;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .social h2 {
+        font-size: 38px;
+        margin-bottom: 30px;
+        color: #5a2d1d;
+      }
+
+      .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+      }
+
+      .social-icons a {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        color: #fff;
+        font-size: 35px;
+        transition: 0.3s;
+      }
+
+      .social-icons a:hover {
+        transform: scale(1.1);
+      }
+
+      .whatsapp {
+        background: #25d366;
+      }
+
+      .instagram {
+        background: #e1306c;
+      }
+
+      .gmail {
+        background: #db4437;
+      }
+
+      /* FOOTER */
+
+      .footer {
+        text-align: center;
+        padding: 20px;
+        color: #777;
+        font-size: 16px;
+      }
+
+      /* MOBILE */
+
+      @media (max-width: 768px) {
+        body {
+          padding: 15px;
+        }
+
+        .header h1 {
+          font-size: 38px;
+        }
+
+        .header p {
+          font-size: 16px;
+        }
+
+        .slides img {
+          height: 300px;
+        }
+
+        .section-title {
+          font-size: 35px;
+        }
+
+        .about {
+          padding: 30px 20px;
+        }
+
+        .left h3,
+        .right h3 {
+          font-size: 25px;
+        }
+
+        .info {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+
+      <div class="header">
+        <h1>Wedding Biodata</h1>
+        <p>Two Souls, One Journey, One Lifetime</p>
+      </div>
+
+      <!-- IMAGE SLIDER -->
+
+      <div class="slider">
+        <div class="slides">
+          <img src="img01.png" alt="Image 1" />
+
+          <img src="img02.png" alt="Image 2" />
+
+          <img src="img03.png" alt="Image 3" />
+        </div>
+      </div>
+
+      <!-- ABOUT SECTION -->
+
+      <section class="about">
+        <h2 class="section-title">About Us</h2>
+
+        <div class="about-content">
+          <!-- LEFT -->
+
+          <div class="left">
+            <h3>વ્યક્તિગત માહિતી</h3>
+
+            <div class="info">
+              <span>નામ :</span>
+              હર્ષ મુકેશભાઈ પરમાર
+            </div>
+
+            <div class="info">
+              <span>જન્મ તારીખ :</span>
+              17 નવેમ્બર 2003
+            </div>
+
+            <div class="info">
+              <span>શિક્ષણ :</span>
+              એમ.કોમ
+            </div>
+
+            <div class="info">
+              <span>વ્યવસાય :</span>
+              જુનિયર એકાઉન્ટન્ટ (₹20,000 પ્રતિ મહિનો)
+            </div>
+
+            <div class="info">
+              <span>ધર્મ :</span>
+              હિંદુ
+            </div>
+
+            <div class="info">
+              <span>ગામનું નામ :</span>
+              સરઢવ
+            </div>
+            <div class="info">
+              <span>મોસાળ :</span>
+              ભાલક,પેથાપુર
+            </div>
+
+            <div class="info">
+              <span>સરનામું :</span>
+              પ્લોટ નં. 78/1, સેક્ટર-25, સૂર્યનારાયણ સોસાયટી, ગાંધીનગર
+            </div>
+
+            <div class="info">
+              <span>શોખ :</span>
+              વાંચન, સંગીત, પ્રવાસ
+            </div>
+          </div>
+
+          <!-- RIGHT -->
+
+          <div class="right">
+
+          <h3>પરિવાર માહિતી</h3>
+
+          <div class="info">
+            <span>પિતાનું નામ :</span>
+            મુકેશભાઈ પરમાર
+          </div>
+          <div class="info">
+            <span>મોસાળ :</span>
+            બાલવા
+          </div>
+
+          <div class="info">
+            <span>વ્યવસાય :</span>
+            પ્રાઇવેટ નોકરી
+          </div>
+
+          <div class="info">
+            <span>માતાનું નામ :</span>
+            મીનાક્ષીબેન પરમાર
+          </div>
+
+          <div class="info">
+            <span>વ્યવસાય :</span>
+            ગૃહિણિ
+          </div>
+
+          <div class="info">
+            <span>બહેનનું નામ (જોડિયા) :</span>
+            હેલી પરમાર (અવિવાહિત)
+          </div>
+
+          <div class="info">
+            <span>વ્યવસાય :</span>
+            અભ્યાસ
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SOCIAL -->
+
+      <section class="social">
+        <h2>Connect With Me</h2>
+
+        <div class="social-icons">
+          <!-- WhatsApp -->
+
+          <a href="https://wa.me/919408477988" target="_blank" class="whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <!-- Instagram -->
+
+          <a
+            href="https://instagram.com/the.happy_03"
+            target="_blank"
+            class="instagram"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <!-- Gmail -->
+
+          <a
+            href="mailto:hp629954@gmail.com?subject=Wedding Biodata"
+            class="gmail"
+          >
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+
+      <div class="footer">© 2026 Wedding Biodata | Designed with ❤️</div>
+    </div>
+  </body>
+</html>
